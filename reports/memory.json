@@ -2,16 +2,6 @@
   "RELIANCE.NS": {
     "history": [
       {
-        "date": "2026-10-26",
-        "score": 52.3,
-        "signal": "NEUTRAL",
-        "ai_verdict": "HOLD",
-        "ai_confidence": "LOW",
-        "price": NaN,
-        "rsi": NaN,
-        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
-      {
         "date": "2026-10-27",
         "score": 53.4,
         "signal": "NEUTRAL",
@@ -300,21 +290,21 @@
         "price": 1339.0,
         "rsi": 48.4,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "TCS.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 50.0,
-        "signal": "NEUTRAL",
+        "date": "2026-12-08",
+        "score": 58.1,
+        "signal": "BUY",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "TCS.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 69.0,
@@ -604,21 +594,21 @@
         "price": 2664.6,
         "rsi": 66.8,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "APOLLOHOSP.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 47.9,
+        "date": "2026-12-08",
+        "score": 50.0,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "APOLLOHOSP.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 60.4,
@@ -908,21 +898,21 @@
         "price": 9348.0,
         "rsi": 69.5,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "DIVISLAB.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 50.9,
+        "date": "2026-12-08",
+        "score": 47.0,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "DIVISLAB.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 64.5,
@@ -1212,6 +1202,16 @@
         "price": 12875.0,
         "rsi": 88.0,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
+      },
+      {
+        "date": "2026-12-08",
+        "score": 43.3,
+        "signal": "NEUTRAL",
+        "ai_verdict": "HOLD",
+        "ai_confidence": "LOW",
+        "price": NaN,
+        "rsi": NaN,
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
       }
     ]
   },
@@ -1265,16 +1265,6 @@
   },
   "HDFCBANK.NS": {
     "history": [
-      {
-        "date": "2026-10-26",
-        "score": 56.1,
-        "signal": "NEUTRAL",
-        "ai_verdict": "HOLD",
-        "ai_confidence": "LOW",
-        "price": NaN,
-        "rsi": NaN,
-        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
       {
         "date": "2026-10-27",
         "score": 44.3,
@@ -1564,21 +1554,21 @@
         "price": 869.0,
         "rsi": 65.7,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "ICICIBANK.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 52.3,
-        "signal": "NEUTRAL",
+        "date": "2026-12-08",
+        "score": 58.6,
+        "signal": "BUY",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "ICICIBANK.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 74.5,
@@ -1868,21 +1858,21 @@
         "price": 1652.2,
         "rsi": 58.8,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "INFY.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 55.8,
+        "date": "2026-12-08",
+        "score": 57.1,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "INFY.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 71.4,
@@ -2172,21 +2162,21 @@
         "price": 1221.9,
         "rsi": 62.3,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "MARUTI.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 51.3,
+        "date": "2026-12-08",
+        "score": 55.8,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "MARUTI.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 62.1,
@@ -2476,6 +2466,16 @@
         "price": 13591.0,
         "rsi": 69.0,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
+      },
+      {
+        "date": "2026-12-08",
+        "score": 57.9,
+        "signal": "NEUTRAL",
+        "ai_verdict": "HOLD",
+        "ai_confidence": "LOW",
+        "price": NaN,
+        "rsi": NaN,
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
       }
     ]
   },
@@ -2505,16 +2505,6 @@
   },
   "IRFC.NS": {
     "history": [
-      {
-        "date": "2026-10-26",
-        "score": 49.3,
-        "signal": "NEUTRAL",
-        "ai_verdict": "HOLD",
-        "ai_confidence": "LOW",
-        "price": NaN,
-        "rsi": NaN,
-        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
       {
         "date": "2026-10-27",
         "score": 46.7,
@@ -2804,6 +2794,16 @@
         "price": 80.0,
         "rsi": 42.8,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
+      },
+      {
+        "date": "2026-12-08",
+        "score": 58.6,
+        "signal": "BUY",
+        "ai_verdict": "HOLD",
+        "ai_confidence": "LOW",
+        "price": NaN,
+        "rsi": NaN,
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
       }
     ]
   },
@@ -2833,16 +2833,6 @@
   },
   "ADANIENT.NS": {
     "history": [
-      {
-        "date": "2026-10-26",
-        "score": 49.4,
-        "signal": "NEUTRAL",
-        "ai_verdict": "HOLD",
-        "ai_confidence": "LOW",
-        "price": NaN,
-        "rsi": NaN,
-        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
       {
         "date": "2026-10-27",
         "score": 42.1,
@@ -3132,21 +3122,21 @@
         "price": 2613.9,
         "rsi": 42.3,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "HINDUNILVR.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 51.5,
+        "date": "2026-12-08",
+        "score": 52.9,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "HINDUNILVR.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 45.4,
@@ -3436,6 +3426,16 @@
         "price": 2227.9,
         "rsi": 74.1,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
+      },
+      {
+        "date": "2026-12-08",
+        "score": 48.3,
+        "signal": "NEUTRAL",
+        "ai_verdict": "HOLD",
+        "ai_confidence": "LOW",
+        "price": NaN,
+        "rsi": NaN,
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
       }
     ]
   },
@@ -3489,16 +3489,6 @@
   },
   "NCC.NS": {
     "history": [
-      {
-        "date": "2026-10-26",
-        "score": 61.6,
-        "signal": "BUY",
-        "ai_verdict": "HOLD",
-        "ai_confidence": "LOW",
-        "price": NaN,
-        "rsi": NaN,
-        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
       {
         "date": "2026-10-27",
         "score": 44.7,
@@ -3788,21 +3778,21 @@
         "price": 123.86,
         "rsi": 29.0,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "DMART.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 46.7,
+        "date": "2026-12-08",
+        "score": 56.1,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "DMART.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 38.3,
@@ -4091,6 +4081,16 @@
         "ai_confidence": "LOW",
         "price": 3512.0,
         "rsi": 54.3,
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
+      },
+      {
+        "date": "2026-12-08",
+        "score": 45.9,
+        "signal": "NEUTRAL",
+        "ai_verdict": "HOLD",
+        "ai_confidence": "LOW",
+        "price": NaN,
+        "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
       }
     ]
@@ -4402,16 +4402,6 @@
   "GOLDBEES.NS": {
     "history": [
       {
-        "date": "2026-10-26",
-        "score": 48.2,
-        "signal": "NEUTRAL",
-        "ai_verdict": "HOLD",
-        "ai_confidence": "LOW",
-        "price": NaN,
-        "rsi": NaN,
-        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
-      {
         "date": "2026-10-27",
         "score": 35.1,
         "signal": "SELL",
@@ -4700,21 +4690,21 @@
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "LTFOODS.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 56.1,
+        "date": "2026-12-08",
+        "score": 44.9,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "LTFOODS.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 51.2,
@@ -5004,13 +4994,9 @@
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "JIOFIN.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
+        "date": "2026-12-08",
         "score": 54.9,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
@@ -5018,7 +5004,11 @@
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "JIOFIN.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 50.1,
@@ -5308,21 +5298,21 @@
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "IOC.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 47.5,
+        "date": "2026-12-08",
+        "score": 52.4,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "IOC.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 79.0,
@@ -5612,21 +5602,21 @@
         "price": 145.0,
         "rsi": 51.6,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "GAIL.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 59.1,
-        "signal": "BUY",
+        "date": "2026-12-08",
+        "score": 56.9,
+        "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "GAIL.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 49.2,
@@ -5916,21 +5906,21 @@
         "price": 196.41,
         "rsi": 65.0,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "TATACAP.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 56.1,
+        "date": "2026-12-08",
+        "score": 52.3,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "TATACAP.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 44.3,
@@ -6220,21 +6210,21 @@
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "BPCL.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 55.9,
-        "signal": "NEUTRAL",
+        "date": "2026-12-08",
+        "score": 61.6,
+        "signal": "BUY",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "BPCL.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 63.9,
@@ -6524,21 +6514,21 @@
         "price": 293.6,
         "rsi": 38.9,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "RAJESHEXPO.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 52.7,
-        "signal": "NEUTRAL",
+        "date": "2026-12-08",
+        "score": 59.4,
+        "signal": "BUY",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "RAJESHEXPO.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 42.0,
@@ -6828,21 +6818,21 @@
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "TMPV.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 53.9,
+        "date": "2026-12-08",
+        "score": 51.7,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "TMPV.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 42.0,
@@ -7132,21 +7122,21 @@
         "price": 260.65,
         "rsi": 48.6,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      }
-    ]
-  },
-  "MHRIL.NS": {
-    "history": [
+      },
       {
-        "date": "2026-10-26",
-        "score": 42.1,
+        "date": "2026-12-08",
+        "score": 56.4,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
         "price": NaN,
         "rsi": NaN,
         "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
-      },
+      }
+    ]
+  },
+  "MHRIL.NS": {
+    "history": [
       {
         "date": "2026-10-27",
         "score": 40.2,
@@ -7420,6 +7410,16 @@
       {
         "date": "2026-12-04",
         "score": 42.1,
+        "signal": "NEUTRAL",
+        "ai_verdict": "HOLD",
+        "ai_confidence": "LOW",
+        "price": NaN,
+        "rsi": NaN,
+        "reasoning": "Both AI models (Groq, Gemini) were unavailable or hit rate limits."
+      },
+      {
+        "date": "2026-12-08",
+        "score": 48.4,
         "signal": "NEUTRAL",
         "ai_verdict": "HOLD",
         "ai_confidence": "LOW",
